@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1A73E8</color> <!-- Google Blue -->
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="primaryContainer">#D2E3FC</color>
+    <color name="onPrimaryContainer">#174EA6</color>
+
+    <color name="secondary">#5F6368</color>
+    <color name="onSecondary">#FFFFFF</color>
+    <color name="secondaryContainer">#F1F3F4</color>
+    <color name="onSecondaryContainer">#3C4043</color>
+
+    <color name="tertiary">#1E8E3E</color> <!-- Google Green -->
+    <color name="onTertiary">#FFFFFF</color>
+    <color name="tertiaryContainer">#E6F4EA</color>
+    <color name="onTertiaryContainer">#137333</color>
+
+    <color name="surface">#FFFFFF</color>
+    <color name="onSurface">#202124</color>
+    <color name="surfaceVariant">#F8F9FA</color>
+    <color name="onSurfaceVariant">#5F6368</color>
+
+    <color name="background">#FFFFFF</color>
+    <color name="onBackground">#202124</color>
+
+    <color name="outline">#DADCE0</color>
+
+    <color name="amazon_orange">#F0C14B</color>
+    <color name="amazon_button_border">#A88734</color>
+</resources>
